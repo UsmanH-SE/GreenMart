@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ 
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Glocery store</title>
+</head>
+<body>
+   <header>
+    <nav class="navbar">
+      <a href="#" class="logo">GreenMart</a>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <a href="#" class="shop-btn">Shop Now</a>
+      <!-- Hamburger button -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    </nav>
+   </header>
+   <main>
+     <section class="hero">
+    <div class="hero-content">
+      <h1>Fresh & Organic Groceries Delivered to Your Doorstep</h1>
+      <p>Eat healthy, live better with GreenMart’s organic selection.</p>
+      <a href="#" class="cta-btn">Explore Products</a>
+    </div>
+  </section>
+  <section class="products-section">
+    <h2>Our Fresh Products</h2>
+    <div class="products-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="images\apples.jpg" alt="Apples">
+        <div class="product-info">
+          <h3>Fresh Apples</h3>
+          <p>Crisp and juicy organic apples.</p>
+          <span class="price">$4.99 / kg</span>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="images\banana.jpg" alt="Bananas">
+        <div class="product-info">
+          <h3>Bananas</h3>
+          <p>Sweet and ripe bananas full of energy.</p>
+          <span class="price">$2.49 / dozen</span>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="images\carrorts.jpg" alt="Carrots">
+        <div class="product-info">
+          <h3>Carrots</h3>
+          <p>Crunchy organic carrots full of vitamins.</p>
+          <span class="price">$3.20 / kg</span>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="images\tomatos.jpg" alt="Tomatoes">
+        <div class="product-info">
+          <h3>Tomatoes</h3>
+          <p>Fresh red tomatoes for your salads.</p>
+          <span class="price">$2.99 / kg</span>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <img src="images\brocoloi.jpg" alt="Broccoli">
+        <div class="product-info">
+          <h3>Broccoli</h3>
+          <p>Green and healthy broccoli florets.</p>
+          <span class="price">$3.80 / kg</span>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <img src="images\orange.jpg" alt="Oranges">
+        <div class="product-info">
+          <h3>Oranges</h3>
+          <p>Fresh and juicy oranges packed with Vitamin C.</p>
+          <span class="price">$4.20 / kg</span>
+        </div>
+      </div>
+      <!-- Product 7 -->
+      <div class="product-card">
+        <img src="images\ladyfinger.jpg" alt="lady finger">
+        <div class="product-info">
+          <h3>Lady finger</h3>
+          <p>Fresh and juicy oranges packed with Vitamin C.</p>
+          <span class="price">$6.20 / kg</span>
+        </div>
+      </div>
+      <!-- Product 8 -->
+      <div class="product-card">
+        <img src="images\bitter gourd.jpg" alt="bitter gourd">
+        <div class="product-info">
+          <h3>Bitter gourd</h3>
+          <p>Fresh and juicy oranges packed with Vitamin C.</p>
+          <span class="price">$5.20 / kg</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="offer-banner">
+    <h2>Limited Offer: Get 20% off on your first order!</h2>
+    <a href="#" class="offer-btn">Order Now</a>
+  </section>
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="about-text">
+      <h2>About GreenMart</h2>
+      <p>
+        At GreenMart, we believe in promoting healthy living through fresh, organic, 
+        and sustainable produce. Our mission is to deliver farm-fresh groceries 
+        straight to your doorstep, helping you and your family eat better while 
+        supporting eco-friendly farming practices.
+      </p>
+    </div>
+    <div class="about-image">
+      <img src="images\about-us.jpg" alt="GreenMart Mission">
+    </div>
+  </section>
+ <!--Contact us-->
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <div>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <div id="nameError" class="error"></div>
+      </div>
+      
+      <div>
+        <label for="email">Email</label>
+        <input type="text" id="email" placeholder="Enter your email">
+        <div id="emailError" class="error"></div>
+      </div>
+      
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Enter your message"></textarea>
+        <div id="messageError" class="error"></div>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+  </section>
+
+   </main>
+   <footer>
+    
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+
+    <div class="social-icons">
+      <a href="#">Facebook<i class="fab fa-facebook"></i></a>
+      <a href="#">Twitter<i class="fab fa-twitter"></i></a>
+      <a href="#">Instagram<i class="fab fa-instagram"></i></a>
+      <a href="#">Linkedin<i class="fab fa-linkedin"></i></a>
+    </div>
+
+    <div class="copyright">
+      © 2025 GreenMart. All rights reserved.
+    </div>
+
+   </footer>
+<script src="script.js"></script>
+</body>
+</html>
